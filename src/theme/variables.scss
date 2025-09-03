@@ -1,0 +1,36 @@
+// For information on how to create your own theme, please see:
+// http://ionicframework.com/docs/theming/
+:root {
+  --ion-color-pastelpink: #f8c8dc; // rosa pastel
+  --ion-color-pastelpink-rgb: 248, 200, 220;
+  --ion-color-pastelpink-contrast: #000000;
+  --ion-color-pastelpink-contrast-rgb: 0, 0, 0;
+  --ion-color-pastelpink-shade: #daafc2;
+  --ion-color-pastelpink-tint: #f9d1e1;
+}
+
+.ion-color-pastelpink {
+  --ion-color-base: var(--ion-color-pastelpink);
+  --ion-color-base-rgb: var(--ion-color-pastelpink-rgb);
+  --ion-color-contrast: var(--ion-color-pastelpink-contrast);
+  --ion-color-contrast-rgb: var(--ion-color-pastelpink-contrast-rgb);
+  --ion-color-shade: var(--ion-color-pastelpink-shade);
+  --ion-color-tint: var(--ion-color-pastelpink-tint);
+}
+:root {
+  --ion-color-pinkstrong: #ff2d95; // rosa pink forte
+  --ion-color-pinkstrong-rgb: 255, 45, 149;
+  --ion-color-pinkstrong-contrast: #ffffff; // texto claro
+  --ion-color-pinkstrong-contrast-rgb: 255, 255, 255;
+  --ion-color-pinkstrong-shade: #e02682;
+  --ion-color-pinkstrong-tint: #ff4aa8;
+}
+
+.ion-color-pinkstrong {
+  --ion-color-base: var(--ion-color-pinkstrong);
+  --ion-color-base-rgb: var(--ion-color-pinkstrong-rgb);
+  --ion-color-contrast: var(--ion-color-pinkstrong-contrast);
+  --ion-color-contrast-rgb: var(--ion-color-pinkstrong-contrast-rgb);
+  --ion-color-shade: var(--ion-color-pinkstrong-shade);
+  --ion-color-tint: var(--ion-color-pinkstrong-tint);
+}
